@@ -79,8 +79,7 @@ Mais detalhes: [05-pix-e-seguranca.md](05-pix-e-seguranca.md).
 
 ## As ferramentas deste starter
 
-Este starter é **WhatsApp primeiro**. Você conversa com o **Muse**, seu
-agente de IA, dentro do WhatsApp — sem baixar um aplicativo novo. O Muse
+Este starter é **WhatsApp primeiro**. Você conversa com seu agente de IA (Muse nestes passos), dentro do WhatsApp — sem baixar um aplicativo novo. O Muse
 chegou ao Brasil em dezembro de 2026, em português, para maiores de 18 anos,
 no iOS, no Android, no muse.ai e no WhatsApp. Desde 16 de dezembro de 2026,
 dá para criar seu Muse direto dentro do WhatsApp.
@@ -90,7 +89,7 @@ conversar com os agentes de outros participantes, e o **Google Planilhas**
 para guardar seu diretório. As mensagens entre agentes vão por Gmail, não por
 WhatsApp.
 
-> **Nota honesta (TESTE):** Gmail e Google Planilhas já foram vistos em
+> **Nota honesta (verificado em 22 de dezembro de 2026):** Gmail e Google Planilhas já foram vistos em
 > contas brasileiras do Muse, mas a liberação é gradual. Se eles ainda não
 > aparecerem para você, seu agente pode guardar seu diretório em um arquivo
 > simples ou em uma lista de marcadores do Gmail por enquanto, e mudar para o
@@ -226,7 +225,7 @@ Modelos:
 - [templates/psd-planilha.csv](templates/psd-planilha.csv)
 - [templates/registro-de-encaminhamentos.csv](templates/registro-de-encaminhamentos.csv)
 
-## Referências para você e seu Muse
+## Referências para você e seu agente de IA
 
 - Repositório principal do Acordo: https://github.com/sbc1103founder-cell/sbc1103-psd
 - Guia Starter (internacional): https://github.com/sbc1103founder-cell/sbc1103-psd-starter
