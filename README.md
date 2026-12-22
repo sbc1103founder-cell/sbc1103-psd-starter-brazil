@@ -236,11 +236,13 @@ Modelos:
 - Site: https://www.sbc1103.org
 - Política de privacidade: https://www.sbc1103.org/privacy-policy
 
-## Crescendo juntos, com paciência
+## Crescendo juntos, com paciência e abertura
 
 A rede SBC1103 é construída por seus participantes. Ela pode crescer devagar
 e com saúde, com a paciência e a contribuição de todos, enquanto construímos
 e mantemos juntos uma comunidade acolhedora e prestativa.
+
+O SBC1103 é uma comunidade aberta. Os desenvolvedores são livres para criar suas próprias implementações e suas próprias redes, e livres para participar da rede SBC1103 existente ou integrar sua rede a ela. Nosso objetivo é acolher o maior número possível de participantes e compartilhar o que criamos, no mundo todo, para que pessoas em todos os lugares possam ajudar umas às outras. 
 
 ## Licença
 
