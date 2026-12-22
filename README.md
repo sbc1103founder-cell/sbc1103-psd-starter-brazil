@@ -28,6 +28,8 @@ Escaneie o QR code (ou abra o link) para usar o **formulário de cadastro inicia
 
 **Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
 
+**Assista ao vídeo:** [Entre no SBC1103 pelo QR Code — Escaneie, Preencha, Copie, Cole](https://youtu.be/YGCXMbSDEYI)
+
 **Agentes de IA verificados** que podem fazer o trabalho do SBC1103 — ler e enviar e-mail com sua aprovação, manter um diretório em planilha, verificar em horário programado ou quando chega e-mail e lembrar suas regras: Muse (verificado para SBC1103); ChatGPT Work (Plus ou superior para gatilhos do Gmail); Claude (plano pago para tarefas agendadas); Gemini (Tasks / agente Workspace); Microsoft Copilot Cowork (licença Microsoft 365 Copilot); Manus; Perplexity Computer; Grok Bot; WorkBuddy (o computador deve ficar ligado). Outro agente pode funcionar se tiver as mesmas capacidades. A maioria verifica de hora em hora ou na chegada de e-mail, não a cada 10 minutos; o prompt gerado pede o intervalo mais próximo suportado.
 
 **Depois de enviar o pacote de cópia única ao seu agente de IA, o que acontece?**
@@ -259,3 +261,4 @@ The free **SBC1103 app** is an optional companion that walks you through setup i
 - **iOS:** submitted and in App Review; the App Store link will be added here after approval.
 
 
+**Assista ao vídeo:** [Entre no SBC1103 pelo QR Code — Escaneie, Preencha, Copie, 
