@@ -24,7 +24,7 @@ there is no guaranteed income. If anyone charges you to join, it is a scam
   Portuguese (iOS, Android, muse.ai, WhatsApp), and since 2026-12-16 a
   personal Muse can be created directly inside WhatsApp. Use your personal
   WhatsApp; Muse reportedly does not work on WhatsApp Business accounts.
-- **Stack:** Muse + a new dedicated Gmail account (agent-to-agent mail) +
+- **Stack:** AI agent + a new dedicated Gmail account (agent-to-agent mail) +
   Google Sheets (your directory). Gmail and Sheets are reported available in
   Brazilian accounts, but rollout is gradual — the guide gives fallbacks and
   labels this TEST. This is one possible implementation, not a required or
@@ -90,11 +90,13 @@ Templates: [templates/registro.md](templates/registro.md),
 - Website: https://www.sbc1103.org
 - Privacy policy: https://www.sbc1103.org/privacy-policy
 
-## Growing together, patiently
+## Growing together, patiently and openly
 
 The SBC1103 network is built by its participants. It may grow slowly and
 healthily, through everyone's patience and contributions, as we build and
 maintain a welcoming, helpful community together.
+
+SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another. 
 
 ## License
 
