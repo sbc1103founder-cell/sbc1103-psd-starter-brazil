@@ -259,6 +259,3 @@ The free **SBC1103 app** is an optional companion that walks you through setup i
 - **Android:** download the current **v1.0.8 APK** from GitHub Releases: https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8 — install only from this official link, never from a file sent in a chat.
 - **Google Play closed testing:** to become a tester, email sbc1103founder@gmail.com from the Google account you use on Google Play and ask to be added as a closed tester.
 - **iOS:** submitted and in App Review; the App Store link will be added here after approval.
-
-
-**Assista ao vídeo:** [Entre no SBC1103 pelo QR Code — Escaneie, Preencha, Copie, 
