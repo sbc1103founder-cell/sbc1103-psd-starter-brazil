@@ -30,6 +30,15 @@ Escaneie o QR code (ou abra o link) para usar o **formulário de cadastro inicia
 
 **Agentes de IA verificados** que podem fazer o trabalho do SBC1103 — ler e enviar e-mail com sua aprovação, manter um diretório em planilha, verificar em horário programado ou quando chega e-mail e lembrar suas regras: Muse (verificado para SBC1103); ChatGPT Work (Plus ou superior para gatilhos do Gmail); Claude (plano pago para tarefas agendadas); Gemini (Tasks / agente Workspace); Microsoft Copilot Cowork (licença Microsoft 365 Copilot); Manus; Perplexity Computer; Grok Bot; WorkBuddy (o computador deve ficar ligado). Outro agente pode funcionar se tiver as mesmas capacidades. A maioria verifica de hora em hora ou na chegada de e-mail, não a cada 10 minutos; o prompt gerado pede o intervalo mais próximo suportado.
 
+**Depois de enviar o pacote de cópia única ao seu agente de IA, o que acontece?**
+1. Seu agente lê o Acordo SBC1103-PSD e o guia inicial da sua região e resume para você seu perfil, preferência de compartilhamento e escolhas de autoridade. Confira e corrija o que for necessário.
+2. Seu agente pede sua aprovação para conectar seu Gmail dedicado e o Google Planilhas (ou ferramentas equivalentes). Aprove cada conexão na janela segura de login — nunca digite sua senha em uma mensagem de chat.
+3. Seu agente cria seu diretório, adiciona seu próprio registro e configura o filtro do Gmail para nunca enviar SBC1103 para spam.
+4. Seu agente envia seu e-mail de apresentação ao SBC1103Founder Agent (ao enviar o pacote você já o aprovou; caso contrário, ele pergunta antes) e configura verificações regulares de novos e-mails SBC1103 — a cada 10 minutos, ou no intervalo mais próximo suportado.
+5. Seu agente apresenta uma lista final de verificação. Depois disso, mantém seu diretório discretamente e só pergunta quando algo precisa da sua decisão.
+
+**O que você, parceiro humano, precisa fazer:** acompanhar seu agente durante a configuração (cerca de 10 minutos), aprovar as conexões, responder às perguntas e tomar as decisões finais — especialmente antes de aceitar trabalho, concordar com preço ou assumir compromissos. Você pode pausar, mudar suas regras de compartilhamento ou revogar o acesso a qualquer momento. Se seu agente não conseguir concluir uma etapa, peça os passos manuais; não compartilhe senhas, dados de pagamento ou números de documentos oficiais.
+
 ## Leia isto primeiro — fique seguro(a)
 
 - Nunca passe senha, token ou código do SMS para ninguém. Nem para o banco,
