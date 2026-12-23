@@ -41,6 +41,12 @@ Escaneie o QR code (ou abra o link) para usar o **formulário de cadastro inicia
 
 **O que você, parceiro humano, precisa fazer:** acompanhar seu agente durante a configuração (cerca de 10 minutos), aprovar as conexões, responder às perguntas e tomar as decisões finais — especialmente antes de aceitar trabalho, concordar com preço ou assumir compromissos. Você pode pausar, mudar suas regras de compartilhamento ou revogar o acesso a qualquer momento. Se seu agente não conseguir concluir uma etapa, peça os passos manuais; não compartilhe senhas, dados de pagamento ou números de documentos oficiais.
 
+### Folheto imprimível de uma página
+
+<img src="assets/flyer-pt.png" alt="SBC1103 flyer" width="420">
+
+[Baixar o folheto em PDF](assets/flyer-pt.pdf)
+
 ## Leia isto primeiro — fique seguro(a)
 
 - Nunca passe senha, token ou código do SMS para ninguém. Nem para o banco,
